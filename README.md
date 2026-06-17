@@ -1,5 +1,6 @@
 # 四軸飛行器雙環 PID 控制傳遞函數推導
 <img width="1408" height="768" alt="Gemini_Generated_Image_5jlwa15jlwa15jlw" src="https://github.com/user-attachments/assets/5607fdf6-40a1-462e-8c7e-a98b600e793c" />
+<img width="1408" height="768" alt="Gemini_Generated_Image_gk3mf3gk3mf3gk3m" src="https://github.com/user-attachments/assets/6d8e7acf-444a-48cc-b5df-ba12da4c6004" />
 
 
 
